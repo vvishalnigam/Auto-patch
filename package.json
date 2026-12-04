@@ -6,8 +6,8 @@
   "devDependencies": {
     "@babel/plugin-proposal-class-properties": "^7.12.1",
     "@babel/plugin-proposal-object-rest-spread": "^7.12.1",
-    "@babel/preset-env": "^7.12.11",
-    "@babel/preset-typescript": "^7.12.7",
+    "@babel/preset-env": "^8.0.0",
+    "@babel/preset-typescript": "^8.0.0",
     "@types/jest": "latest",
     "@types/lodash": "^4.14.165",
     "assert": "^2.0.0",
@@ -91,7 +91,7 @@
     "serve": "webpack && nodemon app.js"
   },
   "dependencies": {
-    "@babel/runtime": "^7.26.10",
+    "@babel/runtime": "^8.0.0",
     "@messageformat/runtime": "^3.0.2",
     "@unilever-kritique/kritique-common": "0.5.78",
     "ajv": "^8.18.0",
